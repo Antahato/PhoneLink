@@ -1,0 +1,18 @@
+# Windows / .NET
+windows/bin/
+windows/obj/
+windows-tests/bin/
+windows-tests/obj/
+*.user
+*.suo
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore/
+
+# Release artifacts
+dist/
+*.log
